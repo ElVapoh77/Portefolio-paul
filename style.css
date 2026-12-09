@@ -586,3 +586,157 @@ code {
     transform: none;
   }
 }
+/* =========================================
+   PAGE DÉDIÉE - TABLEAU DE SYNTHÈSE E5
+   ========================================= */
+
+
+/* -----------------------------------------
+   CONTENEUR PRINCIPAL
+   ----------------------------------------- */
+
+.e5-fullpage {
+
+  /* Utilise 98 % de la largeur du conteneur parent */
+  width: 98%;
+
+  /* Supprime toute limitation de largeur maximale */
+  max-width: none;
+
+  /* Centre horizontalement le conteneur */
+  margin: 0 auto;
+
+  /* Ajoute 40 pixels d'espace intérieur en haut
+     et en bas, sans espace à gauche et à droite */
+  padding: 40px 0;
+}
+
+
+/* -----------------------------------------
+   CONTENEUR DU TABLEAU
+   ----------------------------------------- */
+
+.page-e5 .e5-wrapper {
+
+  /* Utilise toute la largeur disponible */
+  width: 100%;
+
+  /* Ajoute un défilement horizontal uniquement
+     lorsque le tableau dépasse du conteneur */
+  overflow-x: auto;
+
+  /* Ajoute un espace sous le tableau */
+  padding-bottom: 15px;
+}
+
+
+/* -----------------------------------------
+   DIMENSIONS DU TABLEAU
+   ----------------------------------------- */
+
+.page-e5 .e5-table {
+
+  /* Le tableau occupe au minimum toute
+     la largeur disponible */
+  min-width: 100%;
+}
+
+
+/* -----------------------------------------
+   ENCADREMENT DU TABLEAU
+   ----------------------------------------- */
+
+.page-e5 .card {
+
+  /* Espacement intérieur entre la bordure
+     de la carte et le tableau */
+  padding: 15px;
+
+  /* Autorise la carte à rétrécir si nécessaire */
+  min-width: 0;
+}
+
+
+/* -----------------------------------------
+   PERSONNALISATION DE LA BARRE DE DÉFILEMENT
+   ----------------------------------------- */
+
+/* Propriétés standard de la barre de défilement */
+.page-e5 .e5-wrapper {
+
+  /* Couleur du curseur puis couleur du rail */
+  scrollbar-color: #254262 #07111f;
+
+  /* Barre de défilement relativement fine */
+  scrollbar-width: thin;
+}
+
+/* Personnalisation pour les navigateurs compatibles */
+.page-e5 .e5-wrapper::-webkit-scrollbar {
+
+  /* Épaisseur de la barre horizontale */
+  height: 10px;
+}
+
+
+/* Arrière-plan de la barre de défilement */
+.page-e5 .e5-wrapper::-webkit-scrollbar-track {
+
+  /* Fond bleu nuit */
+  background: #07111f;
+
+  /* Arrondissement des extrémités */
+  border-radius: 10px;
+}
+
+
+/* Partie mobile de la barre de défilement */
+.page-e5 .e5-wrapper::-webkit-scrollbar-thumb {
+
+  /* Couleur bleu foncé */
+  background: #254262;
+
+  /* Arrondissement du curseur */
+  border-radius: 10px;
+}
+
+
+/* Modification de la couleur au survol */
+.page-e5 .e5-wrapper::-webkit-scrollbar-thumb:hover {
+
+  /* Bleu lumineux du thème du portfolio */
+  background: #65b8ff;
+}
+/* =========================================
+   CARTE D'ACCÈS AU TABLEAU E5
+   ========================================= */
+
+.e5-preview {
+
+  /* Centre horizontalement le texte */
+  text-align: center;
+
+  /* Ajoute un espace intérieur de 40 pixels */
+  padding: 40px;
+}
+
+
+/* Paragraphes contenus dans la carte */
+.e5-preview p {
+
+  /* Limite la largeur du texte pour faciliter
+     la lecture sur les grands écrans */
+  max-width: 750px;
+
+  /* 15 pixels de marge verticale
+     et centrage horizontal automatique */
+  margin: 15px auto;
+}
+
+
+/* Bouton contenu dans la carte */
+.e5-preview .button {
+
+  /* Ajoute un espace au-dessus du bouton */
+  margin-top: 20px;
+}
