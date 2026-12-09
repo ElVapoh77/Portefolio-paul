@@ -740,3 +740,31 @@ code {
   /* Ajoute un espace au-dessus du bouton */
   margin-top: 20px;
 }
+/* Optimisation des dimensions sur la page E5 */
+
+/* Largeur de la colonne des réalisations */
+.page-e5 .e5-table .left-header {
+  width: 300px;
+  min-width: 300px;
+  max-width: 300px;
+}
+
+/* Largeur de la colonne des périodes */
+.page-e5 .e5-table .period-header {
+  width: 150px;
+  min-width: 150px;
+  max-width: 150px;
+}
+
+/* Largeur des colonnes de compétences */
+.page-e5 .e5-table .rotate {
+  width: 36px;
+  min-width: 36px;
+  max-width: 36px;
+}
+
+/* Largeur du tableau adaptée à son contenu */
+.page-e5 .e5-table {
+  width: max-content;
+  min-width: 100%;
+}
